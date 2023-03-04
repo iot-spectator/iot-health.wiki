@@ -2,21 +2,21 @@
 
 cameras #Checks for number of USB cameras
 
-capacity #
+capacity #Check system capacity information (e.g. HDD)
 
 memory #Checks system memory
 
 os-info #Checks system OS information
 
-platform #
+platform #Checks the current system platform info (e.g. LINUS, UNIX, WINDOWS, MAC)
 
 processor-arch #Check device processor architecture
 
 processors #Check how many processors available
 
-summary #
+temperature #Check device CPU temperature
 
-temperature #Check device processor temperature
+summary #Check all available parameters above in one single command
 
 ---
 
